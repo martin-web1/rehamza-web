@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <title>REHAMZA s. r. o.</title>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
     <header class="hlavicka">
     <a href="index.html" class="logo">
-        <img src="rehamza logo.png" alt="Logo">
+        <img src="assets/images/rehamza-logo.png" alt="Logo">
     </a>
     <button class="hamburger" aria-label="Menu" onclick="toggleMenu()">
         <span></span>
@@ -17,14 +17,15 @@
         <span></span>
     </button>
     <nav class="menu">
-        <a href="javascript:void(0)" onclick="scrollToSection('uvod')">Úvod</a>
-        <a href="javascript:void(0)" onclick="scrollToSection('jak-to-funguje')">Jak to funguje</a>
-        <a href="javascript:void(0)" onclick="scrollToSection('o-nas')">O nás</a>
-        <a href="javascript:void(0)" onclick="scrollToSection('projekty')">Projekty</a>
-        <a href="javascript:void(0)" onclick="scrollToSection('reference')" style="color: #008f7a; text-decoration: none; font-weight: bold; font-family: Arial, sans-serif; padding-bottom: 5px; border-bottom: 2px solid transparent; transition: border-bottom 0.3s ease; line-height: 1.5; display: flex; align-items: center;">Reference</a>
+        <a href="#uvod">Úvod</a>
+        <a href="#jak-to-funguje">Jak to funguje</a>
+        <a href="#o-nas">O nás</a>
+        <a href="#projekty">Projekty</a>
+        <a href="#reference">Reference</a>
         <a href="tel:+420737326541" class="phone-link">+420 737 326 541</a>
         <a href="javascript:void(0)" onclick="scrollToSection('kontakty')" class="kontakt-button">Kontakt</a>
-        <div class="jazyky">
+        <!--! Remove the "display: none" style as soon as a proper English translation is available -->
+        <div class="jazyky" style="display: none;">
             <a href="index.html" class="lang-link">CZ</a> | 
             <a href="index_en.html" class="lang-link">EN</a>
         </div>
@@ -36,8 +37,7 @@
               <h1 class="hero-title">BrainCoach</h1>
               <p class="hero-subtitle">Když rehabilitace baví</p>
               <p class="hero-description">Unikátní software pro podporu paměti a jemné motoriky, který spojuje medicínskou odbornost se zábavou. <br>
-                  Ideální pro trénink mozku a také na rehabilitaci po úrazech či nemocech.</p>
-            
+                  Ideální pro trénink mozku a také na rehabilitaci po úrazech či nemocech.</p>     
         </section>
 
         <!-- SECTION: Jak to funguje -->
@@ -186,7 +186,7 @@
         <footer class="footer">
             <div class="footer-content">
                 <div class="footer-left">
-                    <p>Všechna práva vyhrazena © 2025</p>
+                    <p>Všechna práva vyhrazena © 2026</p>
                 </div>
                 <div class="footer-center">
                     <img src="rehamza logo.png" alt="Logo" class="footer-logo">
@@ -210,19 +210,6 @@
     </main>
 
     <script>
-        function scrollToSection(id) {
-            const element = document.getElementById(id);
-            if (element) {
-                const headerHeight = document.querySelector('.hlavicka').offsetHeight;
-                const elementPosition = element.getBoundingClientRect().top + window.pageYOffset;
-                const offsetPosition = elementPosition - headerHeight - 20; // extra padding
-                window.scrollTo({
-                    top: offsetPosition,
-                    behavior: 'smooth'
-                });
-            }
-        }
-
         function toggleMenu() {
             document.querySelector('.menu').classList.toggle('open');
             document.querySelector('.hamburger').classList.toggle('open');

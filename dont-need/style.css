@@ -1,3 +1,18 @@
+  /**********************************/
+ /* This file is so broke and shit */
+/**********************************/
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #dc9212;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+}
+
 #jak-to-funguje .section-title {
     color: #E6943B;
     font-size: 64px;
@@ -15,37 +30,18 @@
     color: #008f7a !important;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
 .hero {
     color: #E6943B;
 }
 
 /* Barva písma v sekcích */
-.section-grey#jak-to-funguje {
+.section-grey #jak-to-funguje {
     color: #dc9212;
 }
+
 .section,
 .section-grey {
     color: #008f7a;
-}
-/* Základní nastavení */
-body {
-    background-color: #dc9212;
-    margin: 0;
-    padding: 0;
-    font-family: 'Arial', sans-serif;
-    scroll-behavior: smooth;
 }
 
 /* Hlavička - základ */
@@ -61,7 +57,7 @@ body {
     left: 0;
     right: 0;
     z-index: 1000;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 2px 10px #0000001a;
 }
 
 /* Nastavení loga */
@@ -88,6 +84,7 @@ main {
     position: relative;
     text-align: center;
 }
+
 .section-grey {
     background-color: #f4f6f8;
     color: #008f7a;
@@ -141,11 +138,6 @@ main {
     justify-content: center;
 }
 
-
-
-
-
-
 .section {
     background-color: #fff;
     color: #008f7a;
@@ -154,7 +146,6 @@ main {
 .section-grey {
     background-color: #f4f6f8;
     color: #008f7a;
-}
 }
 
 .section-title {
@@ -182,6 +173,7 @@ main {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 40px;
 }
+
 .features-column {
     display: flex;
     flex-direction: column;
@@ -222,17 +214,6 @@ main {
     text-align: center;
 }
 
-/* .step-number kruh odstraněn */
-.step-number {
-    font-size: 32px;
-    font-weight: 900;
-    color: #E6943B;
-    margin-bottom: 10px;
-    display: inline-block;
-}
-    margin: 0 auto 20px;
-}
-
 .step h3 {
     font-size: 24px;
     font-weight: 700;
@@ -253,7 +234,7 @@ main {
 }
 
 .testimonial {
-    background-color: rgba(255,255,255,0.1);
+    background-color: #ffffff1a;
     padding: 40px;
     border-radius: 10px;
 }
@@ -322,47 +303,6 @@ main {
 
 .social-icon:hover {
     color: #f7a440;
-}
-
-/* CTA Sekce BrainCoach */
-.cta-section {
-    background-color: #f5f5f5;
-    padding: 80px 50px;
-    text-align: center;
-}
-
-.cta-content h2 {
-    font-family: 'Arial', sans-serif;
-    font-size: 44px;
-    font-weight: 700;
-    color: #333;
-    margin: 0 0 20px 0;
-    line-height: 1.2;
-}
-
-.cta-content p {
-    font-size: 20px;
-    color: #666;
-    margin: 0 0 40px 0;
-    line-height: 1.6;
-}
-
-.cta-button {
-    background-color: #FFD700;
-    color: #333;
-    padding: 15px 40px;
-    text-decoration: none;
-    font-weight: 900;
-    font-size: 16px;
-    display: inline-block;
-    transition: background-color 0.3s ease;
-    border: none;
-    cursor: pointer;
-    letter-spacing: 1px;
-}
-
-.cta-button:hover {
-    background-color: #FFC700;
 }
 
 /* Kontaktní sekce */
@@ -485,6 +425,7 @@ main {
     background-color: #005e4d;
     color: #fff;
 }
+
 /* Vzhled tlačítka Kontakt */
 .hlavicka nav a.kontakt-button {
     background-color: #f7a440; /* Oranžová barva */
@@ -498,6 +439,7 @@ main {
     font-weight: bold;
     font-family: Arial, sans-serif;
 }
+
 /* 1. Nastavení kontejneru menu - vše do jedné řady */
 .hlavicka nav {
     display: flex;
@@ -537,11 +479,6 @@ main {
     font-family: Arial, sans-serif;
 }
 
-.separator {
-    color: #ffffff;
-    margin: 0 -10px;
-}
-
 .hlavicka nav a.kontakt-button {
    background-color: #f7a440;
     padding: 10px 20px;
@@ -578,6 +515,7 @@ main {
   cursor: pointer;
   z-index: 1100;
 }
+
 .hamburger span {
   display: block;
   width: 28px;
@@ -587,12 +525,15 @@ main {
   border-radius: 2px;
   transition: 0.3s;
 }
+
 .hamburger.open span:nth-child(1) {
   transform: translateY(8px) rotate(45deg);
 }
+
 .hamburger.open span:nth-child(2) {
   opacity: 0;
 }
+
 .hamburger.open span:nth-child(3) {
   transform: translateY(-8px) rotate(-45deg);
 }
@@ -603,6 +544,7 @@ main {
         gap: 8px;
         text-align: center;
     }
+
     .footer-left, .footer-center, .footer-right {
         flex-direction: column;
         gap: 4px;
@@ -611,64 +553,75 @@ main {
         justify-content: center;
         align-items: center;
     }
-  html, body {
-    font-size: 13px !important;
-  }
-  .hlavicka {
-    height: 44px;
-    min-height: 44px;
-    padding: 0 8px;
-  }
-  .hlavicka .logo img {
-    height: 28px;
-  }
-  .hamburger {
-    display: flex;
-    margin-left: auto;
-  }
-  .menu {
-    position: absolute;
-    top: 44px;
-    left: 0;
-    right: 0;
-    background: #fff;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0;
-    padding: 0 0 10px 0;
-    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
-    display: none;
-    z-index: 1099;
-  }
-  .menu.open {
-    display: flex;
-  }
-  .menu > a, .menu .kontakt-button, .menu .lang-link, .menu .phone-link {
-    font-size: 15px !important;
-    padding: 10px 18px !important;
-    width: 100%;
-    text-align: left;
-    border-bottom: 1px solid #eee;
-    margin: 0;
-    display: block;
-  }
-  .jazyky {
-    padding: 10px 18px 0 18px;
-    font-size: 13px !important;
-  }
+
+    html, body {
+        font-size: 13px !important;
+    }
+
+    .hlavicka {
+        height: 44px;
+        min-height: 44px;
+        padding: 0 8px;
+    }
+
+    .hlavicka .logo img {
+        height: 28px;
+    }
+
+    .hamburger {
+        display: flex;
+        margin-left: auto;
+    }
+
+    .menu {
+        position: absolute;
+        top: 44px;
+        left: 0;
+        right: 0;
+        background: #fff;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 0 0 10px 0;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        display: none;
+        z-index: 1099;
+    }
+
+    .menu.open {
+        display: flex;
+    }
+
+    .menu > a, .menu .kontakt-button, .menu .lang-link, .menu .phone-link {
+        font-size: 15px !important;
+        padding: 10px 18px !important;
+        width: 100%;
+        text-align: left;
+        border-bottom: 1px solid #eee;
+        margin: 0;
+        display: block;
+    }
+
+    .jazyky {
+        padding: 10px 18px 0 18px;
+        font-size: 13px !important;
+    }
 }
 
 @media (max-width: 600px) {
   html, body {
     font-size: 11px !important;
   }
+
   .menu > a, .menu .kontakt-button, .menu .lang-link, .menu .phone-link {
     font-size: 13px !important;
     padding: 8px 12px !important;
   }
+
   .jazyky {
     font-size: 11px !important;
   }
+
 }
 
 /* Zmenšení textů v sekcích na mobilu */
@@ -678,30 +631,38 @@ main {
         -webkit-text-stroke: 1px #111;
         text-align: center !important;
     }
+
   .hero-subtitle {
     font-size: 14px !important;
   }
+
     .hero-description, .section-text, .feature p, .step p, .testimonial p, .contact-item p {
         font-size: 12px !important;
         text-align: center !important;
     }
+
   .feature h3, .step h3, .contact-item h3 {
     font-size: 15px !important;
   }
+
 }
 @media (max-width: 600px) {
   .hero-title, .section-title {
     font-size: 16px !important;
   }
+
   .hero-subtitle {
     font-size: 11px !important;
   }
+
   .hero-description, .section-text, .feature p, .step p, .testimonial p, .contact-item p {
     font-size: 10px !important;
   }
+
   .feature h3, .step h3, .contact-item h3 {
     font-size: 12px !important;
   }
+
 }
 
 /* --- Zmenšení hlavicky a loga na mobilu --- */
@@ -711,16 +672,19 @@ main {
     min-height: 36px;
     padding: 0 4px;
   }
+
   .hlavicka .logo img {
     height: 20px;
     max-width: 90px;
   }
+
   .footer-logo {
     height: 24px !important;
     max-width: 90px !important;
     margin: 0 auto;
     display: block;
   }
+
 }
 @media (max-width: 600px) {
   .hlavicka {
@@ -728,15 +692,19 @@ main {
     min-height: 28px;
     padding: 0 2px;
   }
+
   .hlavicka .logo img {
     height: 14px;
     max-width: 60px;
   }
+
   .footer-logo {
     height: 16px !important;
     max-width: 60px !important;
   }
+
 }
+
 /* Zarovnání úvodního textu doleva */
 .hero {
     display: flex;
